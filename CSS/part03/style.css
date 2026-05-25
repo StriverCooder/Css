@@ -1,0 +1,32 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+
+header{
+    height: 70px;
+    background: black;
+    color: white;
+}
+
+.content{
+    background-color: red;
+    height: 90vh;
+}
+
+footer{
+    background-color: gray;
+}
+
+.center{
+    text-align: center;
+}
+
+
+
+
+
+
+
+

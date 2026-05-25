@@ -1,0 +1,26 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+
+
+li{
+    display: inline;
+    font-size: 2vw;
+    margin: 160px;
+}
+
+header{
+    background-color: black;
+    color: white;
+    padding:25px;
+    position: sticky;
+    top:0;
+}
+
+.container{
+    min-height: 2333px;
+    background-color: red;
+    color: black;
+}
+

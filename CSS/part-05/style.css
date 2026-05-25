@@ -1,0 +1,40 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+.navbar{
+    height: 70px;
+    background-color: blue;
+    padding-top: 45px;
+}
+
+.navbar a{
+    text-decoration: none;
+    color: white;
+    margin: 180px;
+}
+
+.right{
+    height: 90vh;
+    background-color: magenta;
+    display: inline-block;
+    width: 49%;
+
+}
+
+.left{
+    height: 90vh;
+    background-color: chocolate;
+    display: inline-block;
+    width: 50%;
+    
+}
+
+.footer{
+    height: 50px;
+    background-color: black;
+    color: white;
+    text-align: center;
+    padding:10px;
+    padding-top: 35px;
+}

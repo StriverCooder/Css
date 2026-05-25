@@ -1,0 +1,17 @@
+
+.box1{
+    width: 300px;
+    height: 200px;
+    background-color: red;
+    font-family: "Roboto Condensed", sans-serif;
+    display: inline-block;
+}
+
+.box2{
+    width: 300px;
+    height: 200px;
+    background-color: blue;
+    display: inline-block;
+}
+
+

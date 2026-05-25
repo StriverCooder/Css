@@ -1,0 +1,35 @@
+
+.container{
+    height: 50vh;
+    display: flex;
+    flex-direction: row;
+    background-color: gray;
+    padding: 20px;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    align-content: space-evenly;
+    gap: 20px;
+    
+}
+
+.box1{
+    height: 234px;
+    width: 332px;
+    background-color: blue;
+    border: 2px solid black;
+}
+
+.box2{
+    height: 234px;
+    width: 332px;
+    background-color: red;
+    border: 2px solid black;
+}
+
+.box3{
+    height: 234px;
+    width: 332px;
+    background-color: green;
+    border: 2px solid black;
+}
